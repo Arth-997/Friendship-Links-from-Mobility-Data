@@ -1,0 +1,29 @@
+{
+  "cleanup_timestamp": "2025-11-08T04:20:04.396014",
+  "project_structure": {
+    "models/": {
+      "enhanced/": "Enhanced SRINet model files",
+      "normal/": "Normal SRINet model files",
+      "enhanced_srinet_implementation.py": "Enhanced SRINet implementation"
+    },
+    "configs/": "All configuration files for different scenarios",
+    "results/": "Training and comparison results",
+    "scripts/": "Training and comparison scripts",
+    "data/": "Original preprocessed datasets (kept intact)",
+    "src/": "Core source code (kept intact)",
+    "notebooks/": "Jupyter notebooks (kept intact)"
+  },
+  "cleanup_actions": [
+    "Removed temporary training directories",
+    "Organized model files by type",
+    "Moved configuration files to dedicated folder",
+    "Archived comparison results with timestamp",
+    "Renamed files for better clarity"
+  ],
+  "comparison_results_summary": {
+    "normal_srinet_pr_auc": 0.875,
+    "enhanced_srinet_pr_auc": 0.9814,
+    "improvement_percentage": 12.16,
+    "recommendation": "Use Enhanced SRINet for production"
+  }
+}

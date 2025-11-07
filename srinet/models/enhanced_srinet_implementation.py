@@ -29,7 +29,7 @@ import numpy as np
 from typing import Dict, List, Optional, Tuple
 
 # Import the enhanced components
-from fourier_enhancements import (
+from .fourier_enhancements import (
     SpectralPositionalEncoding, MultiplexSpectralPE,
     GraphAttentionLayer, MultiHeadCategoryAttention,
     InfoNCELoss, HardNegativeMiner,

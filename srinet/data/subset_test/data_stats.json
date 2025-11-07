@@ -1,0 +1,18 @@
+{
+  "num_users": 170,
+  "num_pois": 23360,
+  "num_checkins": 49463,
+  "categories": {
+    "Other": 24631,
+    "Office": 13000,
+    "Home": 5908,
+    "Restaurant": 2518,
+    "Shopping": 2231,
+    "Transport": 1175
+  },
+  "time_range": {
+    "start": "2009-02-04T05:17:38+00:00",
+    "end": "2010-10-22T03:38:07+00:00"
+  },
+  "processed_at": "2025-11-08T04:49:29.971677"
+}
